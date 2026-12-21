@@ -1,0 +1,11 @@
+# Catalogue des images ISO de Windows proposées par ShuMaint (page « Clé USB De Démarrage »). Une ligne par image : nom|iso ou navigateur|adresse
+# « iso » : ShuMaint télécharge le fichier ; « navigateur » : l'adresse s'ouvre dans le navigateur. Seules les adresses HTTPS de microsoft.com sont acceptées par le logiciel.
+Windows 11 Famille / Pro - outil officiel de Microsoft qui fabrique l'ISO|navigateur|https://go.microsoft.com/fwlink/?linkid=2156295
+Windows 10 Famille / Pro - outil officiel de Microsoft qui fabrique l'ISO|navigateur|https://go.microsoft.com/fwlink/?LinkId=691209
+Windows 11 Entreprise 24H2 - évaluation 90 jours (anglais)|iso|https://go.microsoft.com/fwlink/p/?LinkID=2289031&clcid=0x40c&culture=fr-fr&country=FR
+Windows 10 Entreprise 22H2 - évaluation 90 jours (français)|iso|https://go.microsoft.com/fwlink/p/?LinkID=2208844&clcid=0x40c&culture=fr-fr&country=FR
+Windows 10 Entreprise LTSC 2021 - évaluation 90 jours (français)|iso|https://go.microsoft.com/fwlink/p/?LinkID=2195404&clcid=0x40c&culture=fr-fr&country=FR
+Windows Server 2025 - évaluation 180 jours (anglais)|iso|https://go.microsoft.com/fwlink/p/?LinkID=2293312&clcid=0x40c&culture=fr-fr&country=FR
+Windows Server 2022 - évaluation 180 jours (français)|iso|https://go.microsoft.com/fwlink/p/?LinkID=2195280&clcid=0x40c&culture=fr-fr&country=FR
+Windows Server 2019 - évaluation 180 jours (français)|iso|https://go.microsoft.com/fwlink/p/?LinkID=2195167&clcid=0x40c&culture=fr-fr&country=FR
+Windows Server 2016 - évaluation 180 jours (français)|iso|https://go.microsoft.com/fwlink/p/?LinkID=2195174&clcid=0x40c&culture=fr-fr&country=FR
