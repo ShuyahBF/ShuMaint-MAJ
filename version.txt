@@ -1,7 +1,7 @@
 # Fiche de la DERNIÈRE version publiée de ShuMaint (lue par le logiciel à chaque lancement). Ne pas modifier à la main.
-version=1.24.0
-lot=S21
+version=1.24.1
+lot=S21.1
 date=25/12/2026
-fichier=ShuMaint.exe|489904|d165b8bffd80f9ad1789bd7f68beda41dab664c5aa9861faa699b1f985744e7b
+fichier=ShuMaint.exe|490416|b959a4b6e4e7c4c9bbd28e86977c5d55b2c4f92626a5e130911758f4a000c4e8
 fichier=ShuMaint.exe.config|499|5506ba38c266585e7e60e8cfd37e5c68b7f12a16b7bb11138b8b6249cfa73943
-fichier=ShuMaint.Logique.dll|155568|d60b473f0880b865cef51611e189f7c3f2a0c5347268a672b5a8c2774f4d24c1
+fichier=ShuMaint.Logique.dll|155568|e67c6c506d32f248b449bb54006d611f2d95d651267fe0f1523f686f6f0fec9f
