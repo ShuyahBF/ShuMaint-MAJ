@@ -1,6 +1,6 @@
 # AIDE DE SHUMAINT. Une fiche par page du menu ; « | » sépare les points d'une liste.
 # À chaque changement : mettre à jour la date ci-dessous ET publier ce fichier à la racine de ShuMaint-MAJ (aide.txt).
-date=26/12/2026 23:00
+date=26/12/2026 23:30
 
 [Tableau De Bord]
 but=Voir l'état du poste en un coup d'œil.
