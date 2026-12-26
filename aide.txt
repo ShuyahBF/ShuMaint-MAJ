@@ -1,0 +1,171 @@
+# AIDE DE SHUMAINT. Une fiche par page du menu ; « | » sépare les points d'une liste.
+# À chaque changement : mettre à jour la date ci-dessous ET publier ce fichier à la racine de ShuMaint-MAJ (aide.txt).
+date=26/12/2026 12:00
+
+[Tableau De Bord]
+but=Voir l'état du poste en un coup d'œil.
+etapes=Ouvrez la page : les informations se lisent seules.|Regardez la santé des disques et la place libre.|Actualisez après un changement de matériel.
+precautions=Page en lecture seule : rien n'est modifié.|Ouvrez ShuMaint en administrateur pour des informations complètes.
+resultats=Place libre sous 10 % : libérez de l'espace avant toute autre opération.|Un disque signalé à surveiller : sauvegardez d'abord, analysez ensuite.|Peu de mémoire libre : voyez « Programmes Au Démarrage ».
+depannage=Une case vide : Windows ne communique pas cette information sur ce poste.|Valeurs anciennes : utilisez « Actualiser ».
+
+[Disques Et Partitions]
+but=Voir les disques, analyser et optimiser un volume.
+etapes=Choisissez un volume dans le tableau ou sur la carte.|Analysez le volume.|Optimisez-le si nécessaire et attendez la fin.
+precautions=Un SSD reçoit une optimisation TRIM, jamais une défragmentation.|Ne coupez pas le courant pendant une optimisation.
+resultats=Vérifiez la capacité affichée de chaque disque : elle doit correspondre au disque acheté.|« Démarrage (Windows) » désigne la partition du système : n'y touchez pas sans sauvegarde.|Un disque absent ou sans capacité est un signe de panne ou de mauvaise connexion.
+depannage=Disque invisible : vérifiez câbles et BIOS, puis actualisez.|Optimisation très longue sur un disque dur : vérifiez sa santé avant d'insister.
+
+[Santé Des Disques]
+but=Savoir avant la panne qu'un disque faiblit.
+etapes=Lisez la santé des disques.|Bon : rien à faire.|À surveiller ou CRITIQUE : sauvegardez vos fichiers.
+precautions=La lecture ne modifie rien.|Un disque « Bon » peut quand même tomber en panne : gardez une sauvegarde.
+resultats=Secteurs réalloués ou en attente qui augmentent : remplacez le disque.|Heures de fonctionnement élevées sur un disque « neuf » : il a déjà servi.|Usure d'un SSD proche de 100 % consommée : prévoyez son remplacement.|Température durablement au-dessus de 55 °C : améliorez la ventilation.
+depannage=Aucune donnée : certains boîtiers USB et contrôleurs ne transmettent pas la santé. Branchez le disque en SATA.|Complétez par le test de surface de « Test De Disque ».
+
+[Batterie]
+but=Décider s'il faut charger ou remplacer la batterie.
+etapes=Démarrez la mesure.|Débranchez le chargeur et laissez le poste allumé.|Arrêtez la mesure et lisez le conseil.
+precautions=Enregistrez vos documents avant une longue décharge.|Le recalibrage corrige le pourcentage affiché, il ne rend aucune capacité.|Désactivez une limite de charge à 80 % avant de recalibrer.
+resultats=Capacité sous 60 % environ : remplacement à envisager.|Des minutes par 1 % très courtes confirment une batterie usée.|Une chute brutale du pourcentage indique une jauge déréglée ou des cellules faibles.
+depannage=Capacités non communiquées : limite du pilote ou du fabricant.|PC éteint pendant le recalibrage : rebranchez, rouvrez ShuMaint et cette page.
+
+[Analyse De L'Espace]
+but=Trouver ce qui prend la place sur un disque.
+etapes=Choisissez un volume ou un dossier et analysez-le.|Cliquez dans la carte pour descendre dans les dossiers.|Ouvrez le dossier dans l'Explorateur pour ranger.
+precautions=Analyse en lecture seule.|Ne supprimez rien dans Windows ou Program Files à la main.|Deux fichiers identiques peuvent être tous les deux nécessaires à un logiciel.
+resultats=Commencez par les plus gros dossiers : Téléchargements, vidéos, anciennes sauvegardes.|WinSxS se réduit avec « Nettoyage Et Réparation », jamais à la main.
+depannage=Dossiers inaccessibles : lancez ShuMaint en administrateur.|Analyse lente sur un disque dur : laissez-la finir ou analysez un sous-dossier.
+
+[Nettoyage Et Réparation]
+but=Réparer Windows et libérer de la place.
+etapes=Mesurez la place prise par les anciennes mises à jour.|Lancez le nettoyage voulu.|Attendez la fin, puis redémarrez.
+precautions=Redémarrez d'abord si des mises à jour attendent.|Le nettoyage définitif empêche de désinstaller les mises à jour.|Internet est nécessaire pour réparer l'image de Windows.
+resultats=Ordre conseillé quand Windows se comporte mal : réparer l'image, vérifier les fichiers système, redémarrer.|Sur un disque dur, un nettoyage du magasin peut durer plus d'une heure.
+depannage=Refus de Windows : redémarrez et recommencez.|Réparation impossible : lisez le journal en bas de page, il cite l'erreur de DISM ou de SFC.
+
+[Sauvegarde Et Copie]
+but=Mettre vos fichiers à l'abri sur un autre disque.
+etapes=Choisissez le dossier à copier.|Choisissez la destination sur un autre disque.|Copiez, puis vérifiez.
+precautions=Une copie sur le même disque ne protège pas d'une panne.|Fermez les fichiers ouverts avant de copier.|L'image complète demande un disque avec assez de place libre.
+resultats=Lisez le compte rendu : aucun fichier en échec.|Planifiez la sauvegarde et contrôlez de temps en temps qu'elle a bien réussi.|Essayez de rouvrir quelques fichiers de la copie.
+depannage=Fichiers refusés : droits ou fichier ouvert, voyez le journal.|Sauvegarde planifiée non lancée : le disque de destination n'était pas branché.
+
+[Clonage De Disque]
+but=Copier un disque ou déplacer Windows vers un SSD.
+etapes=Choisissez le disque source et le disque d'arrivée.|Cloner (données) ou Migrer (Windows).|Saisissez EFFACER, attendez, puis démarrez sur le nouveau disque.
+precautions=Le disque d'arrivée est entièrement effacé.|Sauvegardez avant, et vérifiez la capacité réelle d'un SSD neuf.|Ajoutez les dossiers de ShuMaint aux exclusions de l'antivirus et désactivez la mise en veille.|Gardez l'ancien disque intact quelques jours.
+resultats=Méthode « Automatique » : ShuMaint choisit avec ou sans image selon la taille.|Après une migration, choisissez le nouveau disque dans le BIOS.|Un message d'ÉCRITURE met en cause le disque d'arrivée ; de LECTURE, la source.
+depannage=Secteurs illisibles sur la source : cochez « Disque abîmé » après avoir sauvé les fichiers importants.|Disque disparu pendant la copie : câble, port ou disque défectueux.
+
+[Gestion Des Partitions]
+but=Réduire, étendre, créer ou formater des volumes.
+etapes=Choisissez le volume ou le disque.|Indiquez la taille ou la lettre voulue.|Lancez l'action et attendez la fin.
+precautions=Sauvegardez avant toute modification.|Formater et Supprimer détruisent les fichiers.|La conversion d'un disque avec partitions l'efface, sauf le disque de Windows converti par MBR2GPT.
+resultats=On ne peut étendre que sur l'espace libre qui suit le volume.|GPT va avec l'UEFI, MBR avec l'ancien BIOS.
+depannage=Réduction refusée : fichiers non déplaçables ; désactivez temporairement l'hibernation et le fichier d'échange.|Après conversion du disque de Windows, activez l'UEFI dans le BIOS.
+
+[Clé USB De Démarrage]
+but=Fabriquer une clé ou installer Windows neuf.
+etapes=Choisissez l'image ISO (ou téléchargez-la).|Choisissez la clé et créez-la.|Démarrez le PC sur la clé.
+precautions=La clé ou le disque choisi est effacé.|Utilisez une clé de 8 Go au moins.|N'installez que des images officielles.
+resultats=UEFI demande une clé GPT/FAT32, les anciens PC une clé MBR.|Les versions Entreprise et Server proposées sont des évaluations.
+depannage=« Aucun disque » à l'installation : réglez SATA sur AHCI dans le BIOS ou ajoutez les pilotes de stockage à la clé.|Clé non démarrable : essayez un port USB 2.0 et le menu de démarrage du BIOS.
+
+[Cryptage Des Disques]
+but=Rendre un volume illisible sans sa clé (BitLocker).
+etapes=Choisissez le volume.|Chiffrez et enregistrez la clé de récupération.|Gardez la clé ailleurs que sur ce PC.
+precautions=Sans la clé de récupération, les données sont perdues.|Ne rangez jamais la clé sur le volume chiffré.|Sur le volume de Windows, une puce TPM est en principe exigée.
+resultats=« État » montre l'avancement du chiffrement.|Testez le déverrouillage avant de confier le disque à quelqu'un.
+depannage=BitLocker absent : édition de Windows sans cette fonction.|Clé refusée : vérifiez que c'est celle de ce volume.
+
+[Récupération Et Effacement]
+but=Retrouver des fichiers ou effacer un disque pour de bon.
+etapes=Pour retrouver : choisissez le volume et un autre volume de destination.|Pour effacer : choisissez le volume ou le disque.|Saisissez le mot demandé.
+precautions=N'écrivez plus sur un volume où des fichiers ont été supprimés.|L'effacement est irréversible.|Sur un SSD, utilisez aussi l'effacement sécurisé du fabricant.
+resultats=Les versions précédentes n'existent que si Windows gardait des instantanés.|La récupération n'est jamais garantie, surtout sur un SSD avec TRIM.
+depannage=Outil de Microsoft absent : installez « Windows File Recovery » depuis le Microsoft Store.|Volume illisible : réparez-le seulement après avoir récupéré ce qui compte.
+
+[Restauration]
+but=Revenir à un état antérieur de Windows ou reprendre des fichiers.
+etapes=Créez un point de restauration avant une intervention.|En cas de problème, revenez à ce point.|Pour une image ou une copie, choisissez-la puis restaurez.
+precautions=La remise en place d'une image remplace le contenu du disque.|Vos documents ne sont pas sauvegardés par un point de restauration.
+resultats=Ouvrir une image en lecture seule permet de reprendre quelques fichiers sans tout restaurer.
+depannage=Pas de point de restauration : activez la protection du système dans Windows.|Image non trouvée : elle doit être dans le dossier WindowsImageBackup.
+
+[Programmes Au Démarrage]
+but=Accélérer l'ouverture de Windows.
+etapes=Choisissez un programme inutile.|Désactivez-le.|Redémarrez pour juger du résultat.
+precautions=Laissez l'antivirus et les pilotes activés.|Désactiver ne désinstalle pas : tout est réactivable.
+resultats=Désactivez un programme à la fois quand vous avez un doute.
+depannage=Un programme se réactive seul : réglez-le dans ses propres paramètres.
+
+[Désinstaller Des Applications]
+but=Retirer proprement un logiciel et ses restes.
+etapes=Choisissez l'application.|Désinstallez-la et suivez son assistant.|Cochez les restes à supprimer.
+precautions=Vérifiez que vous avez la licence ou le programme d'installation avant de retirer un logiciel utile.|Ne cochez pas un dossier que vous ne reconnaissez pas.
+resultats=Les restes proposés sont des candidats : rien n'est supprimé sans votre accord.
+depannage=Désinstalleur en échec : redémarrez et recommencez.
+
+[Test De Disque]
+but=Vérifier la surface, la vitesse et la capacité réelle.
+etapes=Choisissez le disque ou le volume.|Lancez le test de surface ou de vitesse.|Lisez la phrase de résultat.
+precautions=Le test de capacité EFFACE le disque choisi.|Surface et vitesse ne détruisent rien.|Branchez le portable sur secteur pour un long test.
+resultats=Une seule zone illisible : sauvegardez et remplacez le disque.|Repères : disque dur 80 à 160 Mo/s, SSD SATA 300 à 550 Mo/s.|Capacité : seul le mode « Complet » est certain.
+depannage=Test très lent : disque fatigué ou liaison USB.|Arrêter donne un résultat partiel.
+
+[Défragmentation En Direct]
+but=Défragmenter un disque dur en voyant le travail.
+etapes=Choisissez le volume.|Lisez la carte.|Défragmentez et attendez.
+precautions=Réservé aux disques durs : un SSD n'est jamais défragmenté.|Gardez environ 15 % d'espace libre.|Sauvegardez si la santé du disque est douteuse.
+resultats=Les zones orange viennent de changer.|Une carte plus groupée après le passage montre le gain.
+depannage=Progression nulle : fichiers ouverts ou disque trop plein.
+
+[Ports USB]
+but=Contrôler l'usage des clés et disques USB.
+etapes=Choisissez Autoriser, Lecture Seule ou Bloquer.|Débranchez puis rebranchez la clé.|Vérifiez le résultat.
+precautions=Clavier et souris ne sont pas touchés.|Vérifiez qu'aucune sauvegarde ne dépend d'un disque USB avant de bloquer.
+resultats=« Lecture Seule » empêche la sortie de données tout en laissant lire.
+depannage=Réglage sans effet : redémarrez ; une stratégie d'entreprise peut l'imposer.
+
+[Trafic En Direct]
+but=Voir qui utilise le réseau.
+etapes=Démarrez la surveillance.|Observez les débits et les logiciels connectés.|Arrêtez.
+precautions=Le contenu des communications n'est pas lu.|Ne concluez pas qu'un processus est dangereux sur son seul nom.
+resultats=Le « ? » d'un processus explique son rôle et son chemin.|Un envoi continu et élevé sans raison mérite une analyse antivirus.
+depannage=Aucun débit : vérifiez la carte active.
+
+[Démarrage Windows (BOOTMGR)]
+but=Voir et réparer le démarrage de Windows.
+etapes=Lisez le menu.|Sauvegardez-le.|Réparez seulement si le PC ne démarre pas.
+precautions=Une erreur ici peut empêcher le démarrage : sauvegardez toujours avant.|Vérifiez le disque visé avant de réparer.
+resultats=UEFI et BIOS n'utilisent pas les mêmes fichiers : ShuMaint détecte le mode.|PC en panne : préparez la clé ou branchez son disque sur ce poste.
+depannage=Disque chiffré : déverrouillez-le d'abord.|Toujours pas de démarrage : contrôlez la santé du disque et l'ordre de démarrage du BIOS.
+
+[Diagnostic Internet]
+but=Trouver où la connexion se dégrade.
+etapes=Fermez les gros téléchargements.|Lancez le diagnostic.|Lisez le verdict et transmettez le rapport au besoin.
+precautions=Consomme jusqu'à 30 Mo de données.|Testez en câble pour séparer le Wi-Fi de l'opérateur.
+resultats=Pertes vers la box : problème local. Box correcte mais Internet mauvais : fournisseur d'accès.|Faites plusieurs mesures à des heures différentes.
+depannage=Aucune réponse : vérifiez câble, Wi-Fi et proxy.
+
+[Surveillance Réseau]
+but=Suivre la connexion dans la durée.
+etapes=Réglez la surveillance et enregistrez.|Laissez-la tourner.|Exportez le rapport.
+precautions=Le poste doit rester allumé pendant la période.|Effacer les mesures est définitif.
+resultats=Des pertes répétées aux mêmes heures aident à argumenter auprès de l'opérateur.|L'export CSV s'ouvre dans Excel.
+depannage=Graphique vide : la surveillance n'est pas démarrée.
+
+[Rapport De Maintenance]
+but=Remettre au client la trace des travaux.
+etapes=Choisissez la période.|Créez le rapport PDF.|Relisez-le avant de le remettre.
+precautions=Le rapport peut contenir le nom du poste et des disques : remettez-le à son propriétaire.
+resultats=Les opérations en échec figurent aussi : expliquez-les.|Les archives de sessions sont signées.
+depannage=Historique vide : aucune opération sur la période choisie.
+
+[Abonnement]
+but=Voir les formules et activer la vôtre.
+etapes=Choisissez la formule.|Saisissez le code reçu par WhatsApp.|Activez.
+precautions=Une connexion Internet est nécessaire.|Ne communiquez pas votre code.
+resultats=La licence est liée au poste ou à la clé USB.|« Vérifier L'Abonnement » applique un changement de formule.
+depannage=Code refusé : vérifiez la saisie ou demandez un nouveau code.
