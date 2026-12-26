@@ -1,6 +1,6 @@
 # AIDE DE SHUMAINT. Une fiche par page du menu ; « | » sépare les points d'une liste.
 # À chaque changement : mettre à jour la date ci-dessous ET publier ce fichier à la racine de ShuMaint-MAJ (aide.txt).
-date=26/12/2026 23:30
+date=26/12/2026 23:45
 
 [Tableau De Bord]
 but=Voir l'état du poste en un coup d'œil.
@@ -179,17 +179,17 @@ depannage=Rien ne se lance : vérifiez que le poste était allumé et la formule
 
 [Parc Distant]
 but=Suivre et entretenir les postes de l'entreprise, sur place ou à distance.
-etapes=Cliquez « Actualiser ».|Ajoutez chaque poste : sa clé est montrée une seule fois.|Sur le poste, saisissez la clé dans « Inscrire Ce Poste » et installez le service.|Choisissez un poste, lisez les maintenances recommandées, lancez une opération.|« Suivi » montre le résultat.|Onglet « Plan Du Réseau » : ajoutez les éléments, glissez-les, reliez-les, puis enregistrez.
+etapes=Cliquez « Actualiser ».|Ajoutez chaque poste : sa clé est montrée une seule fois.|Sur le poste, saisissez la clé dans « Inscrire Ce Poste » et installez le service.|Choisissez un poste, lisez les maintenances recommandées, lancez une opération.|« Suivi » montre le résultat.|Onglet « Plan Du Réseau » : ajoutez les éléments, glissez-les, reliez-les, puis enregistrez.|Onglet « Rechercher Sur Le Réseau » : cliquez « Rechercher », cochez les ordinateurs Windows puis « Ajouter Au Parc ».
 precautions=La clé d'un poste est personnelle : ne la partagez pas.|L'infogérance autorise SAWALI à lancer des opérations : retirez-la quand vous le souhaitez.|Aucune opération à distance ne formate, n'efface ni ne clone.
 resultats=Dernier contact ancien : poste éteint, hors ligne ou service arrêté.|Alertes : commencez par les disques.
 depannage=« Ne comprend pas la formule » : il faut l'option Réseau local ou Multisites.|Clé refusée : régénérez-la et saisissez la nouvelle.
 
 [Installation Réseau]
 but=Installer ShuMaint sur les ordinateurs du réseau sans passer devant chacun.
-etapes=Cliquez « Détecter » ou ajoutez les noms.|Cochez les ordinateurs.|Indiquez au besoin un compte administrateur.|Cliquez « Installer » et lisez le journal.
+etapes=Cliquez « Détecter » ou ajoutez les noms.|Le tableau indique le type, la version de Windows et le nom DNS ; il se trie d'un clic sur un en-tête.|Cochez les ordinateurs Windows ; les appareils grisés ne sont cochables qu'en cochant « Autoriser aussi les appareils grisés ».|Indiquez au besoin un compte administrateur.|Cliquez « Installer » et lisez le journal.
 precautions=N'installez que sur des ordinateurs que vous administrez.|Le mot de passe n'est pas gardé.
 resultats=Chaque ordinateur est noté installé ou en échec, avec la raison.
-depannage=Accès refusé : partage administratif, pare-feu ou droits du compte ; installez alors sur place.|Antivirus : ajoutez une exclusion pour ShuMaint.
+depannage=Ordinateur Windows grisé ou « Non identifié » : activez le partage de fichiers et mettez son réseau en « privé », puis relancez.|Accès refusé : partage administratif, pare-feu ou droits du compte ; installez alors sur place.|Antivirus : ajoutez une exclusion pour ShuMaint.
 
 [Temps De Démarrage]
 but=Mesurer le démarrage de Windows et trouver ce qui le ralentit.
