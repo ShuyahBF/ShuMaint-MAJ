@@ -1,6 +1,6 @@
 # AIDE DE SHUMAINT. Une fiche par page du menu ; « | » sépare les points d'une liste.
 # À chaque changement : mettre à jour la date ci-dessous ET publier ce fichier à la racine de ShuMaint-MAJ (aide.txt).
-date=26/12/2026 12:00
+date=26/12/2026 20:00
 
 [Tableau De Bord]
 but=Voir l'état du poste en un coup d'œil.
@@ -169,3 +169,32 @@ etapes=Choisissez la formule.|Saisissez le code reçu par WhatsApp.|Activez.
 precautions=Une connexion Internet est nécessaire.|Ne communiquez pas votre code.
 resultats=La licence est liée au poste ou à la clé USB.|« Vérifier L'Abonnement » applique un changement de formule.
 depannage=Code refusé : vérifiez la saisie ou demandez un nouveau code.
+
+[Tâches Programmées]
+but=Faire entretenir le poste tout seul, aux heures creuses.
+etapes=Choisissez l'opération, le rythme et l'heure.|Cliquez « Programmer ».|Essayez avec « Lancer Maintenant », puis lisez le « Compte Rendu ».|Pour le parc distant, installez le service.
+precautions=Le poste doit être allumé à l'heure choisie.|Une seule programmation par opération.|Les opérations programmées n'effacent ni document ni partition.
+resultats=Chaque passage est noté réussi ou échoué.|Sur un poste rattaché dans SAWALI, le résultat rejoint le parc informatique du client.
+depannage=Rien ne se lance : vérifiez que le poste était allumé et la formule active.|Service arrêté : « Installer Ou Mettre À Jour ».
+
+[Parc Distant]
+but=Suivre et entretenir les postes de l'entreprise, sur place ou à distance.
+etapes=Cliquez « Actualiser ».|Ajoutez chaque poste : sa clé est montrée une seule fois.|Sur le poste, saisissez la clé dans « Inscrire Ce Poste » et installez le service.|Choisissez un poste, lisez les maintenances recommandées, lancez une opération.|« Suivi » montre le résultat.
+precautions=La clé d'un poste est personnelle : ne la partagez pas.|L'infogérance autorise SAWALI à lancer des opérations : retirez-la quand vous le souhaitez.|Aucune opération à distance ne formate, n'efface ni ne clone.
+resultats=Dernier contact ancien : poste éteint, hors ligne ou service arrêté.|Alertes : commencez par les disques.
+depannage=« Ne comprend pas la formule » : il faut l'option Réseau local ou Multisites.|Clé refusée : régénérez-la et saisissez la nouvelle.
+
+[Installation Réseau]
+but=Installer ShuMaint sur les ordinateurs du réseau sans passer devant chacun.
+etapes=Cliquez « Détecter » ou ajoutez les noms.|Cochez les ordinateurs.|Indiquez au besoin un compte administrateur.|Cliquez « Installer » et lisez le journal.
+precautions=N'installez que sur des ordinateurs que vous administrez.|Le mot de passe n'est pas gardé.
+resultats=Chaque ordinateur est noté installé ou en échec, avec la raison.
+depannage=Accès refusé : partage administratif, pare-feu ou droits du compte ; installez alors sur place.|Antivirus : ajoutez une exclusion pour ShuMaint.
+
+[Temps De Démarrage]
+but=Mesurer le démarrage de Windows et trouver ce qui le ralentit.
+etapes=Redémarrez le poste (« Redémarrer », pas « Arrêter »).|Ouvrez la page dans les 15 minutes et cliquez la loupe.|Lisez les durées, ce que Windows a jugé lent et les programmes lancés.|Cliquez l'étincelle pour les recommandations de l'IA (Pro et Entreprise).|Enregistrez le rapport.
+precautions=La page ne modifie rien.|Ne désactivez jamais un antivirus ni un pilote.|Comparez deux mesures avant et après un changement.
+resultats=Jusqu'au bureau : attente avant de voir le bureau.|Après le bureau : temps avant que le poste soit vraiment utilisable.|Avec un disque dur, plus de 2 minutes reste fréquent : un SSD est le remède principal.
+depannage=Aucune mesure : faites « Redémarrer » puis recommencez ; Windows Server n'enregistre pas ces mesures.|Programmes manquants : mesurez juste après l'allumage.
+
