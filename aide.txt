@@ -1,6 +1,6 @@
 # AIDE DE SHUMAINT. Une fiche par page du menu ; « | » sépare les points d'une liste.
 # À chaque changement : mettre à jour la date ci-dessous ET publier ce fichier à la racine de ShuMaint-MAJ (aide.txt).
-date=26/12/2026 23:55
+date=26/12/2026 23:58
 
 [Tableau De Bord]
 but=Voir l'état du poste en un coup d'œil.
@@ -179,7 +179,7 @@ depannage=Rien ne se lance : vérifiez que le poste était allumé et la formule
 
 [Parc Distant]
 but=Suivre et entretenir les postes de l'entreprise, sur place ou à distance.
-etapes=Cliquez « Actualiser » : le tableau réunit les postes du parc et les appareils du réseau local.|Choisissez ou cochez des appareils (Ctrl + clic pour plusieurs) puis « Ajouter » : chaque clé est montrée une seule fois.|Sur le poste, saisissez la clé dans « Inscrire Ce Poste » et installez le service.|Choisissez un poste, lisez les maintenances recommandées, lancez une opération.|« Suivi » montre le résultat.|Onglet « Plan Du Réseau » : ajoutez les éléments, glissez-les, reliez-les, puis enregistrez.
+etapes=Cliquez « Actualiser » : le tableau réunit les postes du parc et les appareils du réseau local.|Cochez des appareils puis « Ajouter » : chaque clé est montrée une seule fois.|Sur le poste, saisissez la clé dans « Inscrire Ce Poste » et installez le service.|Choisissez un poste, lisez les maintenances recommandées, lancez une opération.|« Suivi » montre le résultat.|Onglet « Plan Du Réseau » : ajoutez les éléments, glissez-les, reliez-les, puis enregistrez.
 precautions=La clé d'un poste est personnelle : ne la partagez pas.|L'infogérance autorise SAWALI à lancer des opérations : retirez-la quand vous le souhaitez.|Aucune opération à distance ne formate, n'efface ni ne clone.
 resultats=Dernier contact ancien : poste éteint, hors ligne ou service arrêté.|Alertes : commencez par les disques.
 depannage=« Ne comprend pas la formule » : il faut l'option Réseau local ou Multisites.|Clé refusée : régénérez-la et saisissez la nouvelle.
