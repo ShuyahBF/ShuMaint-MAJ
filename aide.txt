@@ -1,6 +1,6 @@
 # AIDE DE SHUMAINT. Une fiche par page du menu ; « | » sépare les points d'une liste.
 # À chaque changement : mettre à jour la date ci-dessous ET publier ce fichier à la racine de ShuMaint-MAJ (aide.txt).
-date=26/12/2026 23:58
+date=27/12/2026 12:00
 
 [Tableau De Bord]
 but=Voir l'état du poste en un coup d'œil.
@@ -179,17 +179,24 @@ depannage=Rien ne se lance : vérifiez que le poste était allumé et la formule
 
 [Parc Distant]
 but=Suivre et entretenir les postes de l'entreprise, sur place ou à distance.
-etapes=Cliquez « Actualiser » : le tableau réunit les postes du parc et les appareils du réseau local.|Cochez des appareils puis « Ajouter » : chaque clé est montrée une seule fois.|Pour « Modifier », « Nouvelle Clé » ou « Supprimer », choisissez un poste du parc et cochez sa case : ligne décochée, ces boutons sont grisés.|Sur le poste, saisissez la clé dans « Inscrire Ce Poste » et installez le service.|Choisissez un poste, lisez les maintenances recommandées, lancez une opération.|« Suivi » montre le résultat.|Onglet « Plan Du Réseau » : ajoutez les éléments, glissez-les, reliez-les, puis enregistrez.
+etapes=À l'ouverture, les postes de la dernière lecture sont affichés.|Cliquez « Actualiser » : le tableau réunit les postes du parc et les appareils du réseau local.|Cochez des appareils puis « Ajouter » : chaque clé est montrée une seule fois.|Pour « Modifier », « Nouvelle Clé » ou « Supprimer », choisissez un poste du parc et cochez sa case : ligne décochée, ces boutons sont grisés.|Sur le poste, saisissez la clé dans « Paramètres » → « Inscrire Ce Poste Dans Un Parc » et installez le service.|Choisissez un poste, lisez les maintenances recommandées, lancez une opération.|« Suivi » montre le résultat.|Onglet « Plan Du Réseau » : ajoutez les éléments, glissez-les, reliez-les, puis enregistrez.
 precautions=La clé d'un poste est personnelle : ne la partagez pas.|L'infogérance autorise SAWALI à lancer des opérations : retirez-la quand vous le souhaitez.|Aucune opération à distance ne formate, n'efface ni ne clone.
 resultats=Dernier contact ancien : poste éteint, hors ligne ou service arrêté.|Alertes : commencez par les disques.
 depannage=« Ne comprend pas la formule » : il faut l'option Réseau local ou Multisites.|Clé refusée : régénérez-la et saisissez la nouvelle.
 
 [Installation Réseau]
 but=Installer ShuMaint sur les ordinateurs du réseau sans passer devant chacun.
-etapes=Cliquez « Détecter ».|« + » coche les lignes choisies ; il ajoute aussi un ordinateur absent de la liste, par son nom ou son adresse.|Le tableau indique le type, la version de Windows et le nom DNS ; il se trie d'un clic sur un en-tête.|Cochez les ordinateurs Windows ; les appareils grisés ne sont cochables qu'en cochant « Autoriser aussi les appareils grisés ».|Indiquez au besoin un compte administrateur.|Cliquez « Installer » et lisez le journal.
+etapes=À l'ouverture, les appareils de la dernière recherche sont affichés.|Cliquez « Détecter » : la liste est remplacée.|« + » coche les lignes choisies ; il ajoute aussi un ordinateur absent de la liste, par son nom ou son adresse.|Le tableau indique le type, la version de Windows et le nom DNS ; il se trie d'un clic sur un en-tête.|Cochez les ordinateurs Windows ; les appareils grisés ne sont cochables qu'en cochant « Autoriser aussi les appareils grisés ».|Indiquez au besoin un compte administrateur.|Cliquez « Installer » et lisez le journal.
 precautions=N'installez que sur des ordinateurs que vous administrez.|Le mot de passe n'est pas gardé.
 resultats=Chaque ordinateur est noté installé ou en échec, avec la raison.
 depannage=Ordinateur Windows grisé ou « Non identifié » : activez le partage de fichiers et mettez son réseau en « privé », puis relancez.|Accès refusé : partage administratif, pare-feu ou droits du compte ; installez alors sur place.|Antivirus : ajoutez une exclusion pour ShuMaint.
+
+[Rapports Archivés]
+but=Retrouver et rouvrir les rapports gardés chez SAWALI, rangés par poste.
+etapes=Ouvrez la page : la liste se lit toute seule ; « Actualiser » la relit.|Choisissez au besoin un poste dans la liste (formule Entreprise : les postes du parc).|Cliquez un en-tête pour trier.|Choisissez un rapport puis la loupe (ou double-clic) : il s'ouvre avec le logiciel de Windows prévu.
+precautions=Un rapport peut nommer des logiciels ou des fichiers du poste : ne le transmettez qu'à qui doit le lire.|Ouvrir un rapport demande la formule qui ouvre la fonction qui l'a produit.
+resultats=Les rapports enregistrés ou produits sur ce poste arrivent tout seuls ; sans Internet, ils partent au lancement suivant.|Ils sont envoyés tant que l'« Infogérance » est activée (page « Paramètres »).
+depannage=Liste vide : activez l'abonnement et vérifiez la connexion, puis produisez un rapport.|PDF qui ne s'ouvre pas : installez un lecteur PDF.
 
 [Temps De Démarrage]
 but=Mesurer le démarrage de Windows et trouver ce qui le ralentit.
