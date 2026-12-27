@@ -195,7 +195,7 @@ depannage=Ordinateur Windows grisé ou « Non identifié » : activez le partage
 but=Retrouver et rouvrir les rapports gardés chez SAWALI, rangés par poste.
 etapes=Ouvrez la page : la liste se lit toute seule ; « Actualiser » la relit.|Choisissez au besoin un poste dans la liste (formule Entreprise : les postes du parc).|Cliquez un en-tête pour trier.|Choisissez un rapport puis la loupe (ou double-clic) : il s'ouvre avec le logiciel de Windows prévu.
 precautions=Un rapport peut nommer des logiciels ou des fichiers du poste : ne le transmettez qu'à qui doit le lire.|Ouvrir un rapport demande la formule qui ouvre la fonction qui l'a produit.
-resultats=Les rapports enregistrés ou produits sur ce poste arrivent tout seuls ; sans Internet, ils partent au lancement suivant.|Ils sont envoyés tant que l'« Infogérance » est activée (page « Paramètres »).
+resultats=Les rapports enregistrés ou produits sur ce poste arrivent tout seuls ; sans Internet, ils partent au lancement suivant.|Ils sont toujours envoyés, infogérance activée ou non, et chaque plan du réseau enregistré ou exporté les rejoint : dans SAWALI, chaque machine a son historique.
 depannage=Liste vide : activez l'abonnement et vérifiez la connexion, puis produisez un rapport.|PDF qui ne s'ouvre pas : installez un lecteur PDF.
 
 [Temps De Démarrage]
@@ -207,8 +207,8 @@ depannage=Aucune mesure : faites « Redémarrer » puis recommencez ; Windows Se
 
 [Paramètres]
 but=Choisir ce que ce poste partage avec SAWALI.
-etapes=Ouvrez « Paramètres », en haut à droite.|Cochez ou décochez l'infogérance : le choix est enregistré tout de suite.
-precautions=Désactivée, vos rapports ne sont plus visibles par votre infogérant.
-resultats=Activée : chaque rapport porte un numéro et remonte tout seul.
+etapes=Ouvrez « Paramètres », en haut à droite.|Cochez ou décochez l'infogérance : le choix est enregistré tout de suite. Elle concerne les mesures, les journaux et les entretiens à distance ; les rapports et diagrammes sont envoyés dans les deux cas.
+precautions=Les rapports et diagrammes partent chez SAWALI même infogérance désactivée.
+resultats=Chaque rapport porte un numéro et remonte tout seul. Activée : les mesures et les journaux remontent aussi.
 depannage=Rapport absent de SAWALI : vérifiez Internet et le rattachement du poste à votre compte.
 
