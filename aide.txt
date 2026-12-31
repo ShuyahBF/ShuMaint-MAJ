@@ -1,6 +1,6 @@
 # AIDE DE SHUMAINT. Une fiche par page du menu ; « | » sépare les points d'une liste.
 # À chaque changement : mettre à jour la date ci-dessous ET publier ce fichier à la racine de ShuMaint-MAJ (aide.txt).
-date=27/12/2026 18:00
+date=31/12/2026 14:00
 
 [Tableau De Bord]
 but=Voir l'état du poste en un coup d'œil.
@@ -50,6 +50,13 @@ etapes=Choisissez le dossier à copier.|Choisissez la destination sur un autre d
 precautions=Une copie sur le même disque ne protège pas d'une panne.|Fermez les fichiers ouverts avant de copier.|L'image complète demande un disque avec assez de place libre.
 resultats=Lisez le compte rendu : aucun fichier en échec.|Planifiez la sauvegarde et contrôlez de temps en temps qu'elle a bien réussi.|Essayez de rouvrir quelques fichiers de la copie.
 depannage=Fichiers refusés : droits ou fichier ouvert, voyez le journal.|Sauvegarde planifiée non lancée : le disque de destination n'était pas branché.
+
+[Sauvegarde Du Poste]
+but=Mettre à l'abri les réglages du poste, ses dossiers et ses fichiers, maintenant ou régulièrement.
+etapes=Cochez ce qu'il faut sauvegarder et ajoutez vos dossiers et fichiers.|Choisissez la destination sur un autre disque.|Sauvegardez maintenant, ou choisissez la fréquence puis « Programmer ».
+precautions=La sauvegarde contient les réglages du poste : rangez-la en lieu sûr.|Les mots de passe ne sont pas exportés : notez-les à part.|Une base de données copiée en service doit être contrôlée après restauration.
+resultats=Le dossier « Fichiers » est tenu à jour, rien n'y est supprimé.|Chaque passage crée un exemplaire daté dans « Configuration », avec son compte rendu.|La remise en place des réglages se fait à la main à partir de ces fichiers.
+depannage=Élément en échec : lisez le compte rendu, certaines éditions de Windows n'ont pas l'outil demandé.|Tâche non lancée : la destination n'était pas accessible.
 
 [Clonage De Disque]
 but=Copier un disque ou déplacer Windows vers un SSD.
@@ -207,8 +214,8 @@ depannage=Aucune mesure : faites « Redémarrer » puis recommencez ; Windows Se
 
 [Paramètres]
 but=Choisir ce que ce poste partage avec SAWALI.
-etapes=Ouvrez « Paramètres », en haut à droite.|Cochez ou décochez l'infogérance : le choix est enregistré tout de suite. Elle concerne les mesures, les journaux et les entretiens à distance ; les rapports et diagrammes sont envoyés dans les deux cas.
+etapes=Ouvrez « Paramètres », en haut à droite.|Cochez ou décochez l'infogérance : le choix est enregistré tout de suite. Elle concerne les mesures, les journaux et les entretiens à distance ; les rapports et diagrammes sont envoyés dans les deux cas.|Rapport journalier (Pro) : saisissez le numéro WhatsApp et l'heure, puis « Enregistrer » ; « Envoyer Maintenant » permet d'essayer.
 precautions=Les rapports et diagrammes partent chez SAWALI même infogérance désactivée.
 resultats=Chaque rapport porte un numéro et remonte tout seul. Activée : les mesures et les journaux remontent aussi.
-depannage=Rapport absent de SAWALI : vérifiez Internet et le rattachement du poste à votre compte.
+depannage=Rapport absent de SAWALI : vérifiez Internet et le rattachement du poste à votre compte.|Rapport WhatsApp non reçu : le poste doit être allumé et connecté à l'heure choisie ; vérifiez le numéro.
 
