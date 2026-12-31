@@ -1,6 +1,6 @@
 # AIDE DE SHUMAINT. Une fiche par page du menu ; « | » sépare les points d'une liste.
 # À chaque changement : mettre à jour la date ci-dessous ET publier ce fichier à la racine de ShuMaint-MAJ (aide.txt).
-date=31/12/2026 14:00
+date=31/12/2026 16:00
 
 [Tableau De Bord]
 but=Voir l'état du poste en un coup d'œil.
@@ -53,8 +53,8 @@ depannage=Fichiers refusés : droits ou fichier ouvert, voyez le journal.|Sauveg
 
 [Sauvegarde Du Poste]
 but=Mettre à l'abri les réglages du poste, ses dossiers et ses fichiers, maintenant ou régulièrement.
-etapes=Cochez ce qu'il faut sauvegarder et ajoutez vos dossiers et fichiers.|Choisissez la destination sur un autre disque.|Sauvegardez maintenant, ou choisissez la fréquence puis « Programmer ».
-precautions=La sauvegarde contient les réglages du poste : rangez-la en lieu sûr.|Les mots de passe ne sont pas exportés : notez-les à part.|Une base de données copiée en service doit être contrôlée après restauration.
+etapes=Cochez ce qu'il faut sauvegarder et ajoutez vos dossiers et fichiers.|Choisissez la destination sur un autre disque.|Au besoin, choisissez le format ZIP ou 7z et un mot de passe.|Sauvegardez maintenant, ou choisissez la fréquence puis « Programmer ».
+precautions=La sauvegarde contient les réglages du poste : rangez-la en lieu sûr.|Un mot de passe perdu rend l'archive irrécupérable.|Un ZIP protégé s'ouvre avec 7-Zip ou WinRAR, pas avec l'Explorateur de Windows.|Les mots de passe ne sont pas exportés : notez-les à part.|Une base de données copiée en service doit être contrôlée après restauration.
 resultats=Le dossier « Fichiers » est tenu à jour, rien n'y est supprimé.|Chaque passage crée un exemplaire daté dans « Configuration », avec son compte rendu.|La remise en place des réglages se fait à la main à partir de ces fichiers.
 depannage=Élément en échec : lisez le compte rendu, certaines éditions de Windows n'ont pas l'outil demandé.|Tâche non lancée : la destination n'était pas accessible.
 
